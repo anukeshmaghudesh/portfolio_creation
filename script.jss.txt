@@ -1,0 +1,12 @@
+// Simple contact form handler and Hire Me button scroll
+
+document.getElementById('hireMeBtn').addEventListener('click', function() {
+  document.getElementById('contact').scrollIntoView({behavior: 'smooth'});
+});
+
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  // Simulate a form submission
+  document.getElementById('formMessage').textContent = "Thank you for reaching out! I'll reply soon.";
+  document.getElementById('contactForm').reset();
+});
